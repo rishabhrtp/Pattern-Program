@@ -1,0 +1,5 @@
+public class Pattern35 {
+    public static void main(String[] args) {
+
+    }
+}
